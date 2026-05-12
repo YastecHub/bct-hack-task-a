@@ -1,0 +1,12 @@
+fastapi[standard]
+pydantic-settings
+python-dotenv
+
+# LangChain
+langchain
+langchain-core
+
+# LLM providers
+langchain-groq
+langchain-openai
+langchain-ollama
